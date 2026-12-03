@@ -3558,8 +3558,8 @@ __metadata:
   linkType: hard
 
 "ava@npm:^8.0.1":
-  version: 8.5.0
-  resolution: "ava@npm:8.5.0"
+  version: 8.6.0
+  resolution: "ava@npm:8.6.0"
   dependencies:
     "@vercel/nft": "npm:^1.11.0"
     acorn: "npm:^8.19.0"
@@ -3608,7 +3608,7 @@ __metadata:
       optional: true
   bin:
     ava: ./entrypoints/cli.js
-  checksum: 10c0/112b49cf94dc0b5a4344ec659ce43d0096ab752eb70bacdf7df4c06e4edffab0538580fbab11b7879b670fd418167c85fb8667af2a9a3665623d0f38ad6a70d8
+  checksum: 10c0/1faed8b8fede0d62010240f8f26e8cca140caef410f831a4cd5c1d80552906a89ad0f6c363149c00c483b00d5d001d43c38b8f9da71ced928aeb30ea06b456b6
   languageName: node
   linkType: hard
 
